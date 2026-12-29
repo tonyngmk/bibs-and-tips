@@ -1,1 +1,3 @@
-# bibs-and-tips
+# Bibs & Tips
+
+The public web pages of Bibs & Tips: https://tonyngmk.github.io/bibs-and-tips/
